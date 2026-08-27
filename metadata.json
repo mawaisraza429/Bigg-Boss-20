@@ -1,0 +1,6 @@
+{
+  "name": "DesiSerials - Indian TV Serials & Shows Portal",
+  "description": "Watch full episodes and written updates of popular Indian TV shows from Star Plus, Colors TV, Zee TV, Sony TV, SAB TV, and Web Series in HD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

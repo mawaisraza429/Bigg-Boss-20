@@ -1,0 +1,9 @@
+# Robots.txt for DesiSerials Portal
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /*?*preview=true
+
+# Sitemaps
+Sitemap: https://ais-pre-e5zzqmdqizvtdstosoqg7o-772794432002.asia-east1.run.app/sitemap.xml
+Sitemap: https://desiserials.ru/sitemap.xml
